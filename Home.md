@@ -2,4 +2,4 @@ Welcome to the Notation3-By-Example wiki!
 
 ## Articles
 
-[First Steps Into N3: Data Mapping](Data_Mapping_Examples)
+[Semantic Web Reasoning With N3](https://n3.restdesc.org/rules/substantiating-knowledge/)
